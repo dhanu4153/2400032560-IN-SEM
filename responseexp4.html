@@ -1,0 +1,86 @@
+<html>
+<head>
+
+<title>Responsive Webpage</title>
+<style>
+body{
+font-family: Arial;
+margin: 0;
+}
+
+header{
+background-color: rgb(150, 137, 223);
+color: rgb(102, 77, 93);
+padding: 15px;
+text-align: centre;
+}
+
+nav{
+display: flex;
+justify-content: center;
+background-color: rgb(155, 245, 209);
+flex-wrap: wrap;
+}
+
+nav a {
+padding: 14px 20px;
+text-decoration: none;
+color: white;
+}
+
+nav a:hover{
+background-color: purple;
+}
+
+.container{
+padding: 20px;
+display: flex;
+grid-template-columns: repeat(auto-fit,minmax(250px, 1fr))
+gap: 20px;
+}
+
+.card{
+background: yellow;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.card img{
+    height: 300px;
+    width: 300px;
+}
+footer{
+background: blue;
+color: white;
+text-align: center;
+padding: 10px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Responsive Webpage </h1>
+</header>
+<nav>
+<a href="one.html">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="container">
+<div class="card">
+    <img src="https://imgs.search.brave.com/1aKYCP6KYuhYhD-aAU6ez3K7UXkd02J8rr7jH0t4ECE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTM5/ODUxODA2Ny9waG90/by9iYWtlcnktc2hv/cC1pbnRlcmlvci1j/bG9zZS11cC12aWV3/LW9mLWJha2VyeS1j/b3VudGVyLXdpdGgt/ZnJlc2hseS1iYWtl/ZC1mb29kLWFuZC1i/dW5zLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1UZktNX3Nl/WEhnV1lsaTNQLTZS/Z2Q5S25LZGlEanVS/cWNjcFEzLXhWWURr/PQ" alt="">
+</div>
+<div class="card">
+    <img src="https://imgs.search.brave.com/5BvxbcMFfF86CQGzos0efhMCM18W6PUiWYs4WDcQXbA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTg2/Nzc2MjEyL3Bob3Rv/L2Jha2VyeS1pbi1m/cmFuY2UuanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPWFRMzRl/cHJOa2F5UFFsYUxi/dE1QSlgtaVdDNVct/ckZHYUJpODJ3cDd4/ZDQ9" alt="">
+</div>
+<div class="card">
+    <img src="https://imgs.search.brave.com/G-qBP4WzvNw3bOs_vMV9zS1CizNm2-r1Rs1ct9aiN4Q/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5jbnRyYXZlbGxl/ci5jb20vcGhvdG9z/LzY4MGZhMTgxYjAy/Njk5MTQzMjgyNGQw/Ni9tYXN0ZXIvd18z/MjAsY19saW1pdC9N/aWxrJTIwUnVuJTIw/VG9vdGluZyUyMEJl/Y18yODA0MjVfZ2xv/YWxfcHIuanBn" alt="">
+</div>
+</div>
+
+<footer>
+<p>&copy: Responsive Page Example</p>
+</footer>
+</body>
