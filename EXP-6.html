@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Weather</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f2f6fc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .weather-card {
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      width: 380px;
+      text-align: center;
+    }
+
+    .weather-card h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+      font-weight: 600;
+      color: #222;
+    }
+
+    .input-group {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .input-group input {
+      width: 70%;
+      padding: 10px 14px;
+      font-size: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px 0 0 6px;
+      outline: none;
+    }
+
+    .input-group button {
+      background-color: #2979ff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 15px;
+      border-radius: 0 6px 6px 0;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .input-group button:hover {
+      background-color: #1e64d8;
+    }
+
+    .weather-output {
+      border: 1px solid #eee;
+      padding: 25px;
+      border-radius: 10px;
+      font-size: 15px;
+      color: #555;
+      background-color: #fafafa;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="weather-card">
+    <h2>Real-Time Weather</h2>
+    <div class="input-group">
+      <input type="text" placeholder="Enter city name..." />
+      <button>Get Weather</button>
+    </div>
+    <div class="weather-output">
+      Enter a city or wait for last city to load.
+    </div>
+  </div>
+</body>
+</html>
